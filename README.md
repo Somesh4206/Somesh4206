@@ -136,10 +136,10 @@ I'm a **Computer Science and Business Systems** undergraduate. I turn ideas into
 ## 🎓 Certifications
 
 - 🐍 Python Programming
+- ☁️ AWS – Cloud Practitioner Essentials
 - ☕ Programming in Java (NPTEL)
 - ✨ Introduction to Generative AI (Coursera)
-- 🌐 Introduction to IoT and Digital Transformation (NASSCOM)
-- ☁️ Becoming an Agentforce Champion (Salesforce)
+- 🏆 Salesforce – Become an Agentblazer Innovator 2026
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
