@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-label="Somesh M: CS and Business Systems undergraduate focused on AI, ML, Generative AI, RAG and full stack apps">
+  <defs>
+    <linearGradient id="tbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1026"/>
+      <stop offset="1" stop-color="#141B3A"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="250" rx="16" fill="url(#tbg)" stroke="#22D3EE" stroke-opacity="0.25"/>
+  <rect x="0" y="0" width="1200" height="40" rx="16" fill="#101A38"/>
+  <rect x="0" y="24" width="1200" height="16" fill="#101A38"/>
+  <circle cx="28" cy="20" r="7" fill="#F87171"/>
+  <circle cx="52" cy="20" r="7" fill="#FBBF24"/>
+  <circle cx="76" cy="20" r="7" fill="#34D399"/>
+  <text x="600" y="25" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="13" fill="#94A3B8">somesh@vsb:~$</text>
+  <g font-family="Consolas, Menlo, monospace" font-size="18">
+    <text x="36" y="82" fill="#A78BFA">$ whoami</text>
+    <text x="36" y="112" fill="#F8FAFC">Somesh M &#8212; CS &amp; Business Systems undergraduate, VSB Engineering College</text>
+    <text x="36" y="150" fill="#A78BFA">$ focus</text>
+    <text x="36" y="180" fill="#22D3EE">AI &#183; ML &#183; Generative AI &#183; RAG &#183; Full Stack &#183; Flutter</text>
+    <text x="36" y="218" fill="#A78BFA">$ status</text>
+    <text x="138" y="218" fill="#34D399">building&#8230;</text>
+    <rect x="252" y="206" width="11" height="16" fill="#F8FAFC"/>
+  </g>
+</svg>
