@@ -74,7 +74,7 @@ A career intelligence platform designed to connect resumes, skills, career roles
 
 🔗 **[Case Study](https://somesh-m.vercel.app/projects/skillvision-ai)** ·
 💻 **[GitHub](https://github.com/Somesh4206/SkillVision)** ·
-🚀 **[Live Demo](https://skillvisionai.onrender.com)**
+🚀 **[Live Demo](https://skillvisionai-ck9m.onrender.com/)**
 
 ---
 
@@ -90,7 +90,8 @@ An AI-assisted house-planning platform for transforming measurements and require
 **Tech:** Next.js · Prisma · AI · RAG · 2D/3D Visualization
 
 🔗 **[Case Study](https://somesh-m.vercel.app/projects/openblueprint)** ·
-💻 **[GitHub](https://github.com/Somesh4206/OpenBlueprint)**
+💻 **[GitHub](https://github.com/Somesh4206/OpenBlueprint)** ·
+🚀 **[Live Demo](https://openblueprint.vercel.app/)**
 
 > Preliminary layouts are intended for exploration and are not a substitute for a licensed architect.
 
@@ -123,8 +124,9 @@ A learning platform connecting students, teachers and administrators through liv
 **Tech:** Flutter · Firebase · AI · Translation
 
 🔗 **[Case Study](https://somesh-m.vercel.app/projects/jeduai-connect)** ·
-💻 **[GitHub](https://github.com/Somesh4206/JeduAI)** ·
-🚀 **[Live Demo](https://jeduai-connect.netlify.app/)**
+💻 **[GitHub](https://github.com/Somesh4206/JeduAI-app)** ·
+🚀 **[Live Demo](https://jeduai-web.vercel.app/)** ·
+📱 **[Download APK](https://jeduai-web.vercel.app/app/downloads/jeduai.apk)**
 
 ---
 
@@ -139,6 +141,7 @@ A Streamlit application that transforms a single topic into platform-ready Linke
 
 **Tech:** Python 3.11+ · Streamlit · Gemini API · Pydantic · Pandas · Pytest
 
+💻 **[GitHub](https://github.com/Somesh4206/Scriptxt)** ·
 🚀 **[Live Demo](https://scriptxt.streamlit.app/)**
 
 ---
@@ -153,7 +156,7 @@ An interactive full-stack adventure game featuring multiple chapters, achievemen
 
 🔗 **[Case Study](https://somesh-m.vercel.app/projects/adventure-game)** ·
 💻 **[GitHub](https://github.com/Somesh4206/adventure-game)** ·
-🚀 **[Live Demo](https://adventure-game-navy.vercel.app)**
+🚀 **[Live Demo](https://text-adventuregame.vercel.app/game)**
 
 ---
 
